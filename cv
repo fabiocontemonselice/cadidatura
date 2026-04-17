@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Candidatura Comunale</title>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f4f4f4;
+}
+
+header {
+  background: #003366;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+nav {
+  background: #0055a5;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+section {
+  padding: 30px;
+  background: white;
+  margin: 20px;
+  border-radius: 10px;
+}
+
+h2 {
+  color: #003366;
+}
+
+.candidato {
+  margin-bottom: 15px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #003366;
+  color: white;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+  <h1>Fabio Conte Sindaco</h1>
+  <p>Insieme per il futuro di Monselice</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#cv">Curriculum</a>
+  <a href="#lista">Lista</a>
+  <a href="#programma">Programma</a>
+  <a href="#contatti">Contatti</a>
+</nav>
+
+<section id="home">
+  <h2>Presentazione</h2>
+  <p>Mi candido a Sindaco di Monselice per portare competenza, trasparenza e concretezza.</p>
+</section>
+
+<section id="cv">
+  <h2>Curriculum Vitae</h2>
+  <p><a href="cv.pdf" target="_blank">Scarica il CV</a></p>
+</section>
+
+<section id="lista">
+  <h2>Lista Candidati</h2>
+
+  <div class="candidato">
+    <strong>Nome Cognome 1</strong> -
+    <a href="casellari/candidato1.pdf" target="_blank">Casellario</a>
+  </div>
+
+  <div class="candidato">
+    <strong>Nome Cognome 2</strong> -
+    <a href="casellari/candidato2.pdf" target="_blank">Casellario</a>
+  </div>
+
+  <!-- DUPLICA FINO A 16 -->
+
+</section>
+
+<section id="programma">
+  <h2>Programma Elettorale</h2>
+  <ul>
+    <li>Sicurezza e territorio</li>
+    <li>Supporto alle famiglie</li>
+    <li>Sviluppo economico locale</li>
+    <li>Giovani e sport</li>
+  </ul>
+</section>
+
+<section id="contatti">
+  <h2>Contatti</h2>
+  <p>Email: esempio@email.it</p>
+</section>
+
+<footer>
+  <p>© 2026 - Lista Civica</p>
+</footer>
+
+</body>
+</html>
